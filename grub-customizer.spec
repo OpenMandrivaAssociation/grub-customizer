@@ -10,6 +10,7 @@ Source1:	%{name}-grub.cfg
 Source2:	%{name}-pamd
 Patch1:		grub-customizer-3.0.4-russian_desktopfile.patch
 BuildRequires:	cmake
+BuildRequires:	make
 BuildRequires:	gettext
 BuildRequires:	pkgconfig(glib-2.0)
 BuildRequires:	pkgconfig(gtkmm-3.0)
